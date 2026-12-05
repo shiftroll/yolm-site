@@ -329,7 +329,7 @@ collections:
             label: Text
             name: '-63ec39bd'
             widget: string
-          - hint: 'Original text: 2081 Alaskan Way, Seattle, WA 98121, key: -55a04454'
+          - hint: 'Original text: 2801 Alaskan Way, Seattle, WA 98121, key: -55a04454'
             label: Text
             name: '-55a04454'
             widget: string
